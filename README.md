@@ -24,18 +24,32 @@ Kripto ve FX için grafik, çizim araçları, indikatörler, alarmlar ve backtes
 
 ## Özellikler
 
-| Alan | Neler var |
-|---|---|
-| **Grafik** | Lightweight Charts tabanlı; mum, çizgi, Heikin Ashi ve daha fazlası; 1H, 2H, 3H, 4H, 7H, 12H, 1D, 1W, 1A zaman dilimleri; UTC veri ve saat dilimi seçimi |
-| **Sekmeler ve çoklu grafik** | Grafik sekmeleri; 2×1, 2×2, 3×2 vb. düzenler; her pencere varsayılan olarak bağımsız, sembol/zaman dilimi/imleç/aralık bağlantısı isteğe bağlı |
-| **Çizim araçları** | Trend çizgisi, dikdörtgen, Fibonacci, metin ve daha fazlası; tür bazında ayarlar, metin kutusu, satır kaydırma, yazı tipi, hizalama, renk/saydamlık, şablonlar ve otomatik kayıt |
-| **İndikatörler** | MA/EMA, RSI ve diğer indikatörler, Volume Profile, %R Trend Exhaustion |
-| **Alarmlar** | Fiyat, indikatör ve çizim tabanlı gelişmiş alarmlar; yerel bildirimler ve Telegram |
-| **Çoklu zaman dilimi paneli** | Aynı sembol için 1H–1A trend özeti; yalnızca kapanmış mumlar kullanılır |
-| **Backtest** | MA kesişimi, RSI, seviye kırılımı ve özel koşullar; komisyon, spread, slipaj, SL/TP, drawdown ve profit factor; JSON/CSV dışa aktarma |
-| **Ekran görüntüsü** | PNG/JPEG; tek veya çoklu grafik, çizimler dahil |
-| **Veri sağlayıcıları** | Binance, Coinbase, FX (OANDA, Tiingo), FXCM, Dukascopy köprüleri ve isteğe bağlı Pyth Network |
-| **Sistem** | Yerel geçmiş önbelleği, bağlantı durumu paneli, dışa aktarılabilir yerel hata günlükleri ve onaylı otomatik güncelleme |
+| Alan                          | Neler var                                                                                                                                                                        |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Grafik**                    | Lightweight Charts tabanlı; mum, çizgi, Heikin Ashi ve daha fazlası; 1H, 2H, 3H, 4H, 7H, 12H, 1D, 1W, 1A zaman dilimleri; UTC veri ve saat dilimi seçimi                         |
+| **Sekmeler ve çoklu grafik**  | Grafik sekmeleri; 2×1, 2×2, 3×2 vb. düzenler; her pencere varsayılan olarak bağımsız, sembol/zaman dilimi/imleç/aralık bağlantısı isteğe bağlı                                   |
+| **Çizim araçları**            | Trend çizgisi, dikdörtgen, Fibonacci, metin ve daha fazlası; tür bazında ayarlar, metin kutusu, satır kaydırma, yazı tipi, hizalama, renk/saydamlık, şablonlar ve otomatik kayıt |
+| **İndikatörler**              | MA/EMA, RSI ve diğer indikatörler, Volume Profile, %R Trend Exhaustion                                                                                                           |
+| **Alarmlar**                  | Fiyat, indikatör ve çizim tabanlı gelişmiş alarmlar; yerel bildirimler ve Telegram                                                                                               |
+| **Çoklu zaman dilimi paneli** | Aynı sembol için 1H–1A trend özeti; yalnızca kapanmış mumlar kullanılır                                                                                                          |
+| **Backtest**                  | MA kesişimi, RSI, seviye kırılımı ve özel koşullar; komisyon, spread, slipaj, SL/TP, drawdown ve profit factor; JSON/CSV dışa aktarma                                            |
+| **Ekran görüntüsü**           | PNG/JPEG; tek veya çoklu grafik, çizimler dahil                                                                                                                                  |
+| **Veri sağlayıcıları**        | Binance, Coinbase, FX (OANDA, Tiingo), FXCM, Dukascopy köprüleri ve isteğe bağlı Pyth Network                                                                                    |
+| **Sistem**                    | Yerel geçmiş önbelleği, bağlantı durumu paneli, dışa aktarılabilir yerel hata günlükleri ve onaylı otomatik güncelleme                                                           |
+
+## Ekran Görüntüleri
+
+### Ana Grafik Ekranı
+
+![CRYVEX TERMINAL - Main Chart](docs/screenshots/main-chart.png)
+
+### Çoklu Grafik Düzeni
+
+![CRYVEX TERMINAL - Multi Chart](docs/screenshots/multi-chart.png)
+
+### İndikatörler ve Teknik Analiz
+
+![CRYVEX TERMINAL - Indicators](docs/screenshots/indicators.png)
 
 ## Durum ve dürüst notlar
 
@@ -58,6 +72,7 @@ Ayrıntılar için: [KNOWN_ISSUES.md](KNOWN_ISSUES.md), [TEST_REPORT.md](TEST_RE
 ## Hızlı başlangıç (Windows)
 
 **Gereksinimler:**
+
 - Node.js 22+
 - Python 3.11+
 
@@ -97,6 +112,7 @@ Anahtarlar uygulamadaki **Dosya → Veri sağlayıcıları** penceresinden giril
 OANDA, Tiingo, Pyth ve desteklenen diğer sağlayıcıların anahtarları işletim sisteminin anahtar zincirinde veya yerel sınırlı izinli dosyada saklanır.
 
 **Güvenlik notları:**
+
 - Gerçek API anahtarlarını GitHub'a yüklemeyin.
 - `.env.example` yalnızca örnek yapılandırma dosyasıdır.
 - Gerçek anahtarlarınızı commit etmeyin veya paylaşmayın.
