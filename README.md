@@ -66,6 +66,45 @@ cd backend; python -m pytest -q -c pytest.ini ..\tests\backend
 cd ..\frontend; npx tsc --noEmit -p .      # tip denetimi
 ```
 Tarayıcı (Playwright) testleri `tests\e2e\` altındadır.
+## Kullanılan Teknolojiler
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lightweight Charts
+
+### Backend
+- Python
+- FastAPI
+- WebSocket
+- SQLite
+
+### Desktop Application
+- Electron
+- Node.js
+- PyInstaller
+
+### Testing & CI/CD
+- Pytest
+- Playwright
+- GitHub Actions
+
+### Market Data Integrations
+- Binance
+- Coinbase
+- OANDA
+- Tiingo
+- FXCM
+- Dukascopy
+- Pyth Network (Optional)
+
+### Development Tools
+- Git
+- GitHub
+- npm
+- Visual Studio Code
 
 ## Proje yapısı
 ```
