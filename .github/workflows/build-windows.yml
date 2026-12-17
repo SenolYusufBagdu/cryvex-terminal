@@ -1,0 +1,32 @@
+# Windows kurulum dosyasını (.exe) GitHub'ın Windows makinesinde üretir. Sır GEREKTİRMEZ: veri anahtarları
+# uygulamaya kullanıcı tarafından kendi bilgisayarında girilir, derlemeye girmez.
+name: build-windows
+on:
+  workflow_dispatch: {}
+  push:
+    tags: ["v*"]
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Bağımlılıklar
+        run: |
+          npm ci
+          npm --prefix frontend ci
+          python -m pip install -r backend/requirements.txt pyinstaller
+      - name: Testler
+        run: |
+          npm test
+          python -m pip install pytest pytest-asyncio
+          python -m pytest -q -c backend/pytest.ini
+      - name: Kurulum dosyasını üret
+        run: npm run dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CRYVEX-TERMINAL-Setup
+          path: release/*.exe

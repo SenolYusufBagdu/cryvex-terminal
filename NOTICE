@@ -1,0 +1,19 @@
+CRYVEX TERMINAL (BGD TERMINAL)
+Copyright 2026 CRYVEX TERMINAL contributors
+
+Bu ürün Apache License 2.0 altında lisanslanmıştır (bkz. LICENSE).
+Apache-2.0 yazılım lisansıdır; piyasa verisi yeniden dağıtım izni VERMEZ ve "CRYVEX"/"BGD" adı ve logosu
+üzerinde marka hakkı tanımaz (bkz. docs/TRADEMARK_AND_DATA.md).
+
+Bu ürün aşağıdaki açık kaynak bileşenleri içerir (tam liste: docs/THIRD_PARTY_LICENSES.md):
+
+TradingView Lightweight Charts™
+Copyright (c) 2025 TradingView, Inc.
+Lisans: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Kaynak: https://github.com/tradingview/lightweight-charts
+Atıf: Bu üründe TradingView Lightweight Charts™ kullanılmaktadır — https://www.tradingview.com/
+
+Inter yazı tipi (@fontsource-variable/inter) — SIL Open Font License 1.1.
+certifi (Python, arka uç paketine girer) — MPL-2.0; değiştirilmemiştir, kaynağı https://github.com/certifi/python-certifi adresindedir.
+React, FastAPI, Starlette, Uvicorn, HTTPX, Pydantic, Electron ve diğer bileşenler MIT/BSD/Apache-2.0/ISC
+lisanslarıyla kullanılmaktadır; ilgili telif ve lisans metinleri paketlerinin içindedir.

@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Varsayılan (BGD Dark); gerçek değerleri theme/store.ts açılışta ve her değişimde yazar. */
+:root {
+  color-scheme: dark;
+  --bgd-bg: 11 16 24; --bgd-chart: 19 23 34; --bgd-chart-text: 230 233 240; --bgd-chart-muted: 154 163 181; --bgd-chart-ctl: 27 34 48; --bgd-panel: 17 25 35; --bgd-raised: 24 35 50; --bgd-menu: 22 32 48;
+  --bgd-border: 38 50 65; --bgd-text: 209 212 220; --bgd-strong: 243 246 251; --bgd-muted: 141 156 174; --bgd-accent: 18 184 196;
+  --bgd-up: 22 184 165; --bgd-down: 240 82 96; --bgd-warn: 227 179 65; --bgd-select: 76 154 255;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: rgb(var(--bgd-bg));
+  color: rgb(var(--bgd-text));
+  font-family: 'Inter Variable', Inter, 'Segoe UI', system-ui, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--bgd-border)) transparent;
+}
+
+button {
+  font: inherit;
+}
+
+/* Çizim katmanı imleçleri (LWC kendi canvas'ında imleç ayarladığı için !important gerekir) */
+.bgd-cur-move,
+.bgd-cur-move * { cursor: move !important; }
+.bgd-cur-handle,
+.bgd-cur-handle * { cursor: pointer !important; }
+.bgd-cur-cross,
+.bgd-cur-cross * { cursor: crosshair !important; }
+
+/* Özel başlık çubuğu: sürüklenebilir alan ve içindeki etkileşimli öğeler */
+.drag { -webkit-app-region: drag; }
+.no-drag { -webkit-app-region: no-drag; }
+
+/* fiyat tiki: kısa arka plan parlaması (yön rengiyle) */
+@keyframes tickUp { from { background-color: rgb(var(--bgd-up) / 0.38); } to { background-color: transparent; } }
+@keyframes tickDown { from { background-color: rgb(var(--bgd-down) / 0.38); } to { background-color: transparent; } }
+.tick-up { animation: tickUp 0.9s ease-out; }
+.tick-down { animation: tickDown 0.9s ease-out; }
+@media (prefers-reduced-motion: reduce) { .tick-up, .tick-down { animation: none; } }
