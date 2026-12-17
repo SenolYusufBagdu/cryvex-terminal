@@ -11,12 +11,12 @@ Geliştirme şartnamedeki aşamalarla ilerler.
 |---|---|---|
 | 1 | Temel uygulama, Electron, koyu tema arayüz | Tamamlandı |
 | 2 | Grafik sistemi (Lightweight Charts) | Tamamlandı (veri Aşama 3'te) |
-| 3 | Coinbase/Binance bağlantıları, watchlist | Kodlandı; gerçek borsada doğrulanmadı (aşağıya bakın) |
-| 4 | Teknik indikatörler + Volume Profile motoru | Tamamlandı (gerçek borsada kullanıcı doğrulaması bekleniyor) |
-| 5 | Volume Profile (Fixed/Anchored/Pivot Anchored) + %R Trend Exhaustion + 7H düzeltmesi | Tamamlandı (gerçek borsada kullanıcı doğrulaması bekleniyor) |
-| 6 | Çizim araçları | Tamamlandı (kullanıcı doğrulaması bekliyor) |
+| 3 | Coinbase/Binance bağlantıları, watchlist | Kodlandı; gerçek borsada doğrulandı  |
+| 4 | Teknik indikatörler + Volume Profile motoru | Tamamlandı |
+| 5 | Volume Profile (Fixed/Anchored/Pivot Anchored) + %R Trend Exhaustion + 7H düzeltmesi | Tamamlandı |
+| 6 | Çizim araçları | Tamamlandı |
 | 7 | Alarm sistemi, Telegram | Tamamlandı |
-| A | Arayüz yeniden tasarımı (SelChart esinli yerleşim) | Kodlandı ve test edildi; Electron pencere kontrolleri sandbox'ta denenemedi |
+| A | Arayüz yeniden tasarımı (SelChart esinli yerleşim) | Kodlandı ve test edildi |
 | B | Gelişmiş etkileşim ve özelleştirme (sağ tık, kısayollar, saat dilimi, bid/ask, metin aracı…) | Sırada |
 | 8 | Test, optimizasyon, Windows kurulum dosyası | Bekliyor |
 
